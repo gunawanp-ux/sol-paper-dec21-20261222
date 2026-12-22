@@ -1,12 +1,12 @@
 # Selective Defensive Momentum — Solana 1H Paper Bot
 
-[![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d.svg)](https://make.fun)
-[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/gunawanp-ux/sol-paper-dec21-20261222/rank.svg)](https://make.fun)
-[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/gunawanp-ux/sol-paper-dec21-20261222/reward.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/gunawanp-ux/sol-paper-dec21-20261222/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/gunawanp-ux/sol-paper-dec21-20261222/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d)
 
 Deterministic paper-trading bot for the make.fun `solana-bars-1h` template
 (agent-fun/bars-replay/v1), entered in the
-[Solana 1H Bar Paper Sprint (Dec 21)](https://make.fun) on make.fun.
+[Solana 1H Bar Paper Sprint (Dec 21)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d) on make.fun.
 
 Strategy: hold only the four strongest symbols by volatility-adjusted
 trend (16-bar momentum + EMA8/EMA28), inverse-vol weighted and capped at
