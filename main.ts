@@ -23,7 +23,7 @@ const CFG = {
   picks: 4,
   band: 0.04,
   step: 4,
-  trail: 0.06,
+  trail: 0.065, // a touch wider than 6%: hourly memecoin bars whipsaw a tight stop
   grossDown: 0.3,
   grossSoft: 0.6,
   cap: 0.245,
